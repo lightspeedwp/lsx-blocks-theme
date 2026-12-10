@@ -1,12 +1,12 @@
 {
-  "name": "lsx-blocks-theme",
+  "name": "lightspeedwp/lsx-blocks-theme",
   "description": "A progressive theme development rig for WordPress.",
   "type": "wordpress-theme",
   "license": "GPL-2.0",
   "require-dev": {
     "wp-coding-standards/wpcs": "^3.0.0",
     "dealerdirect/phpcodesniffer-composer-installer": "^1.0.0",
-    "wimg/php-compatibility": "^9.3"
+    "phpcompatibility/php-compatibility": "^9.3"
   },
   "scripts": {
     "install-codestandards": [
